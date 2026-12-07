@@ -428,6 +428,12 @@ url = "https://www.void-island.com"
 avatar = "https://www.void-island.com/author_icon.jpg"
 description = "属于电波系的世界"
 
+[[blogs]]
+name = "楠家小筑"
+url = "https://riko.kusunoki.cc"
+avatar = "https://riko.kusunoki.cc/images/icon.png"
+description = "无能的理子小姐"
+
 [[nonBlogs]]
 name = "三千院の暗"
 url = "https://moe.lu"
